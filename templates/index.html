@@ -1,5 +1,5 @@
 {% extends 'basic.html' %}
-{% block title %}ManeGaikwad Hall | Premium Banquet Venues{% endblock title %}
+{% block title %}BookMyHall | Premium Banquet Venues{% endblock title %}
 
 {% block body %}
 {% load static %}
@@ -469,6 +469,124 @@
         line-height: 1.5;
     }
 
+    /* Footer Styles */
+    .main-footer {
+        background-color: var(--secondary-color);
+        color: white;
+        padding: 80px 0 30px;
+        margin-top: 50px;
+    }
+
+    .footer-brand {
+        font-family: 'Playfair Display', serif;
+        font-size: 2rem;
+        font-weight: 700;
+        margin-bottom: 20px;
+        display: block;
+        color: white;
+        text-decoration: none;
+    }
+
+    .footer-brand span {
+        color: var(--primary-color);
+    }
+
+    .footer-text {
+        color: #999;
+        line-height: 1.8;
+        margin-bottom: 25px;
+    }
+
+    .footer-heading {
+        font-family: 'Playfair Display', serif;
+        font-size: 1.3rem;
+        font-weight: 600;
+        margin-bottom: 30px;
+        position: relative;
+        padding-bottom: 15px;
+    }
+
+    .footer-heading::after {
+        content: '';
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 40px;
+        height: 2px;
+        background: var(--primary-color);
+    }
+
+    .footer-links {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    .footer-links li {
+        margin-bottom: 15px;
+    }
+
+    .footer-links a {
+        color: #999;
+        text-decoration: none;
+        transition: var(--transition);
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .footer-links a:hover {
+        color: var(--primary-color);
+        transform: translateX(5px);
+    }
+
+    .social-links {
+        display: flex;
+        gap: 15px;
+        margin-top: 25px;
+    }
+
+    .social-icon {
+        width: 40px;
+        height: 40px;
+        background: rgba(255,255,255,0.05);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        transition: var(--transition);
+        text-decoration: none;
+    }
+
+    .social-icon:hover {
+        background: var(--primary-color);
+        color: var(--secondary-color);
+        transform: translateY(-3px);
+    }
+
+    .newsletter-form .form-control {
+        background: rgba(255,255,255,0.05);
+        border: 1px solid rgba(255,255,255,0.1);
+        color: white;
+    }
+
+    .newsletter-form .form-control:focus {
+        background: rgba(255,255,255,0.1);
+        border-color: var(--primary-color);
+        box-shadow: none;
+        color: white;
+    }
+
+    .footer-bottom {
+        padding-top: 30px;
+        margin-top: 60px;
+        border-top: 1px solid rgba(255,255,255,0.05);
+        text-align: center;
+        color: #666;
+        font-size: 0.9rem;
+    }
+
     @keyframes fadeIn {
         from { opacity: 0; transform: translateY(20px); }
         to { opacity: 1; transform: translateY(0); }
@@ -518,7 +636,7 @@
 <section class="hero-section">
     <div class="container">
         <div class="hero-content">
-            <h1 class="hero-title">Mane<span>Gaikwad</span> Halls</h1>
+            <h1 class="hero-title">BookMy<span>Hall</span></h1>
             <p class="hero-subtitle">Experience luxury and elegance in every event. From intimate gatherings to grand celebrations, we provide the perfect backdrop for your special moments.</p>
             <div class="d-flex gap-3 justify-content-center flex-wrap">
                 <span class="badge px-4 py-2 rounded-pill" style="background: rgba(212, 175, 55, 0.2); color: white; border: 1px solid rgba(212, 175, 55, 0.5);">🎉 Weddings</span>
@@ -845,5 +963,59 @@
         });
     });
 </script>
+
+<footer class="main-footer">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-4 col-md-6">
+                <a href="/" class="footer-brand">BookMy<span>Hall</span></a>
+                <p class="footer-text">
+                    The premium destination for finding and booking the most exquisite banquet halls and venues for your life's most precious celebrations.
+                </p>
+                <div class="social-links">
+                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+
+            <div class="col-lg-2 col-md-6">
+                <h4 class="footer-heading">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="/"><i class="fas fa-chevron-right small"></i> Home</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right small"></i> Our Halls</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right small"></i> Promotions</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right small"></i> Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-2 col-md-6">
+                <h4 class="footer-heading">Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#"><i class="fas fa-chevron-right small"></i> Wedding Events</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right small"></i> Corporate Meets</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right small"></i> Catering</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right small"></i> Decorations</a></li>
+                </ul>
+            </div>
+
+            <div class="col-lg-4 col-md-6">
+                <h4 class="footer-heading">Newsletter</h4>
+                <p class="footer-text">Subscribe to receive updates on new venues and exclusive offers.</p>
+                <form class="newsletter-form">
+                    <div class="input-group mb-3">
+                        <input type="email" class="form-control" placeholder="Email Address">
+                        <button class="btn btn-primary" type="button">Join</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; {% now "Y" %} BookMyHall Premium Venues. All Rights Reserved. Designed for Excellence.</p>
+        </div>
+    </div>
+</footer>
 
 {% endblock body %}
